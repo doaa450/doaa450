@@ -33,17 +33,17 @@
 | [Demand Forecasting](https://github.com/doaa450/Store-Item-demand-forecasting) | Weekly demand forecasts per store and item | XGBoost, Pandas |
 | [Trip Duration API](https://github.com/doaa450/Mini-MLOPS-Projects) | Serves NYC taxi trip duration predictions | FastAPI, ONNX, Docker |
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+| Category | Skills |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-555555?style=flat-square) |
+| **ML / DL** | ![Supervised Learning](https://img.shields.io/badge/Supervised%20Learning-555555?style=flat-square) ![Unsupervised Learning](https://img.shields.io/badge/Unsupervised%20Learning-555555?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-1F4E79?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FF9D00?style=flat-square&logo=huggingface&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-555555?style=flat-square) |
+| **Statistics & Forecasting** | ![Hypothesis Testing](https://img.shields.io/badge/Hypothesis%20Testing-555555?style=flat-square) ![A/B Testing](https://img.shields.io/badge/A/B%20Testing-555555?style=flat-square) ![statsmodels](https://img.shields.io/badge/statsmodels-555555?style=flat-square) ![Time Series Forecasting](https://img.shields.io/badge/Time%20Series%20Forecasting-555555?style=flat-square) ![LSTM](https://img.shields.io/badge/LSTM-555555?style=flat-square) |
+| **Generative AI** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-555555?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-555555?style=flat-square) ![Hybrid Search](https://img.shields.io/badge/Hybrid%20Search-555555?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-555555?style=flat-square) |
+| **MLOps** | ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![BentoML](https://img.shields.io/badge/BentoML-555555?style=flat-square) ![Locust](https://img.shields.io/badge/Locust-555555?style=flat-square) ![Evidently](https://img.shields.io/badge/Evidently-555555?style=flat-square) |
+| **Deployment** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Data & Visualisation** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-555555?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-555555?style=flat-square) |
 
 ## 🌱 Currently Learning
 
